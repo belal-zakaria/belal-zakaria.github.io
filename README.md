@@ -1,17 +1,19 @@
 # belal-zakaria.github.io
 
-Source of my scientific portfolio website, served by GitHub Pages at https://belal-zakaria.github.io/.
+Scientific portfolio of Belal Zakaria, Erasmus Mundus i-MESC master's student in battery materials and electrochemistry.
 
-The site is plain HTML, CSS and JavaScript with no build step and no third-party scripts, trackers or external requests. Fonts (Inter and Source Serif 4, SIL Open Font License 1.1) are hosted in `fonts/`.
+Live site: https://belal-zakaria.github.io/
 
-| Path | Content |
-|---|---|
-| `index.html` | All page content |
-| `css/style.css`, `css/fonts.css` | Styles and font declarations |
-| `js/main.js` | Mobile menu and section highlighting |
-| `assets/` | Simulator preview image, social preview image, favicon |
-| `cv/` | Academic and industrial CVs (PDF) |
+## Structure
 
-My featured project, an interactive LiFePO₄ lithium transport simulator, lives in its own repository: [belal-zakaria/lfp-transport-simulator](https://github.com/belal-zakaria/lfp-transport-simulator).
+- `index.html` single-page portfolio
+- `css/` styles and self-hosted font declarations
+- `js/lfp-model.js` the same lithium-accessibility equations as the [LiFePO₄ transport simulator](https://belal-zakaria.github.io/lfp-transport-simulator/)
+- `js/main.js` navigation, CV menu, citation copy, map and the small interactive model
+- `fonts/` Inter, Source Serif 4 and IBM Plex Mono (SIL Open Font License)
+- `cv/` public CVs without phone numbers
+- `assets/` images, BibTeX file and logos
 
-© Belal Zakaria. The text, CVs and images are not licensed for reuse.
+Plain HTML, CSS and JavaScript. No frameworks, no build step, no tracking or analytics.
+
+Logos belong to their owners and indicate education, employment, training or course providers only.
